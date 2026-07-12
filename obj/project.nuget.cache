@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "I6clEAJdlwc=",
+  "success": true,
+  "projectFilePath": "/home/lorenzo/Documents/C#/CRUD/CRUD.csproj",
+  "expectedPackageFiles": [
+    "/home/lorenzo/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.2/microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "/home/lorenzo/.nuget/packages/microsoft.extensions.logging.abstractions/8.0.2/microsoft.extensions.logging.abstractions.8.0.2.nupkg.sha512",
+    "/home/lorenzo/.nuget/packages/mysqlconnector/2.6.1/mysqlconnector.2.6.1.nupkg.sha512"
+  ],
+  "logs": []
+}
