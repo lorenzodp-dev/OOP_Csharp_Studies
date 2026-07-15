@@ -1,20 +1,17 @@
 using MySqlConnector;
 
-namespace Database 
+namespace Database
 {
-    public class Db 
+    public class Db
     {
-        public async static void CreateConnection() 
+        private const string ConnectionString =
+            "Server=?;User ID=?;Password=?;Database=?";
+
+        public static async Task<MySqlConnection> CreateConnectionAsync()
         {
-            try
-            {
-                await using var connection = new MySqlConnection("Server=localhost;User ID=root;Password=2204;Database=copa2026");
-                await connection.OpenAsync();
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine($"Erro! Detalhes: {ex.Message}");
-            }
+            var connection = new MySqlConnection(ConnectionString);
+            await connection.OpenAsync();
+            return connection; 
         }
     }
 }
